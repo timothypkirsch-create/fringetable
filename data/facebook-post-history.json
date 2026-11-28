@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-19T22:30:20.820Z",
-      "slug": "somali-laxoox-canjeero",
-      "name": "Somali Laxoox (Canjeero)",
-      "group": "horn-northeast-africa",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122121956097455847",
-      "tracked_url": "https://fringetable.com/recipes/somali-laxoox-canjeero.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-20T01:49:48.928Z",
       "slug": "jamaican-escovitch-fish",
       "name": "Jamaican Escovitch Fish",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131480323455847",
       "tracked_url": "https://fringetable.com/recipes/lao-khao-poon.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-11-28T22:32:11.929Z",
+      "slug": "burmese-tofu-nway",
+      "name": "Burmese Tofu Nway",
+      "group": "southeast-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122131510425455847",
+      "tracked_url": "https://fringetable.com/recipes/burmese-tofu-nway.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
