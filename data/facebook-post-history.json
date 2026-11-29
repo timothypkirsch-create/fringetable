@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-20T16:02:15.532Z",
-      "slug": "assamese-masor-tenga",
-      "name": "Assamese Masor Tenga",
-      "group": "himalayas-south-asia",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122122160331455847",
-      "tracked_url": "https://fringetable.com/recipes/assamese-masor-tenga.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-20T19:57:12.187Z",
       "slug": "hopi-piki-bread",
       "name": "Hopi Piki Bread — Home Adaptation",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131540239455847",
       "tracked_url": "https://fringetable.com/recipes/jamaican-ackee-saltfish.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-11-29T19:00:40.386Z",
+      "slug": "uzbek-palov",
+      "name": "Uzbek Palov",
+      "group": "caucasus-central-west-asia",
+      "slot": "morning",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122131680603455847",
+      "tracked_url": "https://fringetable.com/recipes/uzbek-palov.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
