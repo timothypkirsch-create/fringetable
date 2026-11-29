@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-20T19:57:12.187Z",
-      "slug": "hopi-piki-bread",
-      "name": "Hopi Piki Bread — Home Adaptation",
-      "group": "indigenous-americas",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122122202553455847",
-      "tracked_url": "https://fringetable.com/recipes/hopi-piki-bread.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-21T01:29:00.255Z",
       "slug": "puerto-rican-mofongo",
       "name": "Puerto Rican Mofongo",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131680603455847",
       "tracked_url": "https://fringetable.com/recipes/uzbek-palov.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-11-29T22:55:34.981Z",
+      "slug": "vietnamese-bun-rieu",
+      "name": "Vietnamese Bún Riêu Cua",
+      "group": "southeast-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122131714269455847",
+      "tracked_url": "https://fringetable.com/recipes/vietnamese-bun-rieu.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
