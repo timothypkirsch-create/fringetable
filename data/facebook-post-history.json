@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-21T16:31:03.044Z",
-      "slug": "roasted-squash-maple-pepitas",
-      "name": "Roasted Squash with Maple & Pepitas",
-      "group": "indigenous-americas",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122122405815455847",
-      "tracked_url": "https://fringetable.com/recipes/roasted-squash-maple-pepitas.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-21T19:58:54.935Z",
       "slug": "azerbaijani-badambura",
       "name": "Azerbaijani Badambura",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131751679455847",
       "tracked_url": "https://fringetable.com/recipes/azerbaijani-badambura.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-01T00:13:58.208Z",
+      "slug": "haudenosaunee-three-sisters-soup",
+      "name": "Haudenosaunee Three Sisters Soup",
+      "group": "indigenous-americas",
+      "slot": "morning",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122131930953455847",
+      "tracked_url": "https://fringetable.com/recipes/haudenosaunee-three-sisters-soup.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
