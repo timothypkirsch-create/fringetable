@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-21T19:58:54.935Z",
-      "slug": "azerbaijani-badambura",
-      "name": "Azerbaijani Badambura",
-      "group": "caucasus-central-west-asia",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122122471245455847",
-      "tracked_url": "https://fringetable.com/recipes/azerbaijani-badambura.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-22T01:45:31.173Z",
       "slug": "moroccan-zaalouk",
       "name": "Moroccan Zaalouk",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131930953455847",
       "tracked_url": "https://fringetable.com/recipes/haudenosaunee-three-sisters-soup.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-01T07:50:35.081Z",
+      "slug": "bhutanese-hoentay",
+      "name": "Bhutanese Hoentay",
+      "group": "himalayas-south-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122131988223455847",
+      "tracked_url": "https://fringetable.com/recipes/bhutanese-hoentay.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
