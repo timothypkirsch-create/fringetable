@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-22T01:45:31.173Z",
-      "slug": "moroccan-zaalouk",
-      "name": "Moroccan Zaalouk",
-      "group": "maghreb-west-africa",
-      "slot": "evening",
-      "style": "discovery",
-      "mode": "link",
-      "post_id": "1243283225542345_122122519221455847",
-      "tracked_url": "https://fringetable.com/recipes/moroccan-zaalouk.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-10-22T16:47:44.213Z",
       "slug": "uzbek-manti",
       "name": "Uzbek Manti",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122131988223455847",
       "tracked_url": "https://fringetable.com/recipes/bhutanese-hoentay.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-01T10:59:16.202Z",
+      "slug": "bengali-shorshe-ilish",
+      "name": "Bengali Shorshe Ilish (Hilsa in Mustard Sauce)",
+      "group": "himalayas-south-asia",
+      "slot": "evening",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122132014653455847",
+      "tracked_url": "https://fringetable.com/recipes/bengali-shorshe-ilish.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
