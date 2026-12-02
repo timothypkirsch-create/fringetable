@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-23T01:02:40.506Z",
-      "slug": "amazigh-vegetable-couscous",
-      "name": "Amazigh Vegetable Couscous",
-      "group": "maghreb-west-africa",
-      "slot": "evening",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122122791351455847",
-      "tracked_url": "https://fringetable.com/recipes/amazigh-vegetable-couscous.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-10-23T16:02:05.305Z",
       "slug": "filipino-laing",
       "name": "Filipino Laing",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122132231301455847",
       "tracked_url": "https://fringetable.com/recipes/ethiopian-injera-firfir.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-02T17:39:34.877Z",
+      "slug": "ghanaian-kelewele",
+      "name": "Ghanaian Kelewele",
+      "group": "maghreb-west-africa",
+      "slot": "evening",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122132259477455847",
+      "tracked_url": "https://fringetable.com/recipes/ghanaian-kelewele.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
