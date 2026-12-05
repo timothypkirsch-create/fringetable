@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-25T15:11:07.823Z",
-      "slug": "malaysian-nasi-lemak",
-      "name": "Malaysian Nasi Lemak",
-      "group": "southeast-asia",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122123428101455847",
-      "tracked_url": "https://fringetable.com/recipes/malaysian-nasi-lemak.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-25T19:22:57.684Z",
       "slug": "cherokee-buffalo-hominy-bean-hot-pot",
       "name": "Cherokee Buffalo, Hominy and Bean Hot Pot",
@@ -1320,6 +1309,17 @@
       "mode": "link",
       "post_id": "1243283225542345_122132681355455847",
       "tracked_url": "https://fringetable.com/recipes/haitian-diri-kole-pwa-rouj.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-05T04:54:05.625Z",
+      "slug": "peruvian-causa-a-la-limena",
+      "name": "Peruvian Causa a la Limeña (Chicken-Filled Potato Terrine)",
+      "group": "indigenous-americas",
+      "slot": "evening",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122132702637455847",
+      "tracked_url": "https://fringetable.com/recipes/peruvian-causa-a-la-limena.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
