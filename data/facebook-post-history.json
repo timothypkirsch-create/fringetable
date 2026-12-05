@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-26T01:20:39.922Z",
-      "slug": "lowcountry-benne-wafers",
-      "name": "Lowcountry Benne Wafers",
-      "group": "caribbean-lowcountry",
-      "slot": "evening",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122123514939455847",
-      "tracked_url": "https://fringetable.com/recipes/lowcountry-benne-wafers.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-10-26T17:12:46.119Z",
       "slug": "peruvian-causa-a-la-limena",
       "name": "Peruvian Causa a la Limeña (Chicken-Filled Potato Terrine)",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122132832435455847",
       "tracked_url": "https://fringetable.com/recipes/east-javanese-rawon.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-05T23:35:09.266Z",
+      "slug": "circassian-chicken",
+      "name": "Circassian Chicken",
+      "group": "caucasus-central-west-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122132860311455847",
+      "tracked_url": "https://fringetable.com/recipes/circassian-chicken.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
