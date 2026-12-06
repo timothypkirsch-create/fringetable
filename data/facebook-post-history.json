@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-26T17:12:46.119Z",
-      "slug": "peruvian-causa-a-la-limena",
-      "name": "Peruvian Causa a la Limeña (Chicken-Filled Potato Terrine)",
-      "group": "indigenous-americas",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122123692239455847",
-      "tracked_url": "https://fringetable.com/recipes/peruvian-causa-a-la-limena.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-26T22:29:45.969Z",
       "slug": "azerbaijani-meat-qutab",
       "name": "Azerbaijani Meat Qutab",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122132860311455847",
       "tracked_url": "https://fringetable.com/recipes/circassian-chicken.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-06T03:26:44.977Z",
+      "slug": "bhutanese-ema-datshi",
+      "name": "Bhutanese Ema Datshi",
+      "group": "himalayas-south-asia",
+      "slot": "evening",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122132881989455847",
+      "tracked_url": "https://fringetable.com/recipes/bhutanese-ema-datshi.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
