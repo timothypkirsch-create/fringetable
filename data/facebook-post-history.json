@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-26T22:29:45.969Z",
-      "slug": "azerbaijani-meat-qutab",
-      "name": "Azerbaijani Meat Qutab",
-      "group": "caucasus-central-west-asia",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122123741955455847",
-      "tracked_url": "https://fringetable.com/recipes/azerbaijani-meat-qutab.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-27T01:42:04.407Z",
       "slug": "senegalese-chicken-yassa",
       "name": "Senegalese Chicken Yassa",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122132881989455847",
       "tracked_url": "https://fringetable.com/recipes/bhutanese-ema-datshi.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-06T20:14:45.545Z",
+      "slug": "sudanese-asida",
+      "name": "Sudanese Asida",
+      "group": "horn-northeast-africa",
+      "slot": "morning",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133023295455847",
+      "tracked_url": "https://fringetable.com/recipes/sudanese-asida.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
