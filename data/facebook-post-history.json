@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-27T21:38:18.651Z",
-      "slug": "shiro-wot",
-      "name": "Shiro Wot",
-      "group": "horn-northeast-africa",
-      "slot": "afternoon",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122123961693455847",
-      "tracked_url": "https://fringetable.com/recipes/shiro-wot.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-28T02:18:20.671Z",
       "slug": "nigerian-efo-riro",
       "name": "Nigerian Efo Riro",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133074463455847",
       "tracked_url": "https://fringetable.com/recipes/nigerian-jollof-rice.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-08T01:34:24.710Z",
+      "slug": "minangkabau-beef-rendang",
+      "name": "Minangkabau Beef Rendang",
+      "group": "southeast-asia",
+      "slot": "morning",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133233973455847",
+      "tracked_url": "https://fringetable.com/recipes/minangkabau-beef-rendang.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
