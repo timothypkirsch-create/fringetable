@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-28T17:09:04.394Z",
-      "slug": "nepali-aloo-tama-bodi",
-      "name": "Nepali Aloo Tama Bodi",
-      "group": "himalayas-south-asia",
-      "slot": "morning",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124147687455847",
-      "tracked_url": "https://fringetable.com/recipes/nepali-aloo-tama-bodi.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-28T20:47:06.156Z",
       "slug": "dine-kneel-down-bread",
       "name": "Diné Kneel-Down Bread — Home Adaptation",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133252531455847",
       "tracked_url": "https://fringetable.com/recipes/sierra-leonean-cassava-leaf-stew.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-08T08:34:48.782Z",
+      "slug": "haitian-legim",
+      "name": "Haitian Legim",
+      "group": "caribbean-lowcountry",
+      "slot": "evening",
+      "style": "table",
+      "mode": "link",
+      "post_id": "1243283225542345_122133279921455847",
+      "tracked_url": "https://fringetable.com/recipes/haitian-legim.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
