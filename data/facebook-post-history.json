@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-29T18:50:37.585Z",
-      "slug": "vietnamese-bun-rieu",
-      "name": "Vietnamese Bún Riêu Cua",
-      "group": "southeast-asia",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124392961455847",
-      "tracked_url": "https://fringetable.com/recipes/vietnamese-bun-rieu.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-29T21:20:19.415Z",
       "slug": "ethiopian-gomen",
       "name": "Ethiopian Gomen",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133417963455847",
       "tracked_url": "https://fringetable.com/recipes/eritrean-hamli.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-09T08:05:17.269Z",
+      "slug": "georgian-lobio",
+      "name": "Georgian Lobio",
+      "group": "caucasus-central-west-asia",
+      "slot": "evening",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133451389455847",
+      "tracked_url": "https://fringetable.com/recipes/georgian-lobio.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
