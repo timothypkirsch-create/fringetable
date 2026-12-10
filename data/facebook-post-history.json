@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-30T18:29:47.999Z",
-      "slug": "lao-larb-neua",
-      "name": "Lao Larb Neua",
-      "group": "southeast-asia",
-      "slot": "morning",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124621591455847",
-      "tracked_url": "https://fringetable.com/recipes/lao-larb-neua.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-30T22:17:18.006Z",
       "slug": "moroccan-bissara",
       "name": "Northern Moroccan Bissara (Fava Bean Purée)",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133641745455847",
       "tracked_url": "https://fringetable.com/recipes/puerto-rican-arroz-con-gandules.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-10T10:50:32.818Z",
+      "slug": "pueblo-posole-red-chile",
+      "name": "Pueblo Posole with Red Chile",
+      "group": "indigenous-americas",
+      "slot": "evening",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133669723455847",
+      "tracked_url": "https://fringetable.com/recipes/pueblo-posole-red-chile.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
