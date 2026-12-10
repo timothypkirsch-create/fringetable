@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-30T02:02:46.219Z",
-      "slug": "jamaican-festival",
-      "name": "Jamaican Festival Fried Dumplings",
-      "group": "caribbean-lowcountry",
-      "slot": "evening",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124459879455847",
-      "tracked_url": "https://fringetable.com/recipes/jamaican-festival.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-10-30T18:29:47.999Z",
       "slug": "lao-larb-neua",
       "name": "Lao Larb Neua",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133597939455847",
       "tracked_url": "https://fringetable.com/recipes/betawi-gado-gado.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-10T07:33:48.595Z",
+      "slug": "puerto-rican-arroz-con-gandules",
+      "name": "Puerto Rican Arroz con Gandules",
+      "group": "caribbean-lowcountry",
+      "slot": "afternoon",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133641745455847",
+      "tracked_url": "https://fringetable.com/recipes/puerto-rican-arroz-con-gandules.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
