@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-29T21:20:19.415Z",
-      "slug": "ethiopian-gomen",
-      "name": "Ethiopian Gomen",
-      "group": "horn-northeast-africa",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124417687455847",
-      "tracked_url": "https://fringetable.com/recipes/ethiopian-gomen.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-10-30T02:02:46.219Z",
       "slug": "jamaican-festival",
       "name": "Jamaican Festival Fried Dumplings",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133451389455847",
       "tracked_url": "https://fringetable.com/recipes/georgian-lobio.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-10T01:49:33.830Z",
+      "slug": "betawi-gado-gado",
+      "name": "Betawi Gado-Gado",
+      "group": "southeast-asia",
+      "slot": "morning",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133597939455847",
+      "tracked_url": "https://fringetable.com/recipes/betawi-gado-gado.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
