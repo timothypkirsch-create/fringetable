@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-31T16:51:56.899Z",
-      "slug": "haudenosaunee-three-sisters-soup",
-      "name": "Haudenosaunee Three Sisters Soup",
-      "group": "indigenous-americas",
-      "slot": "morning",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124863253455847",
-      "tracked_url": "https://fringetable.com/recipes/haudenosaunee-three-sisters-soup.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-10-31T20:57:34.385Z",
       "slug": "persian-ash-reshteh",
       "name": "Persian Ash Reshteh",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122133849489455847",
       "tracked_url": "https://fringetable.com/recipes/uzbek-samsa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-11T11:54:21.122Z",
+      "slug": "georgian-badrijani-nigvzit",
+      "name": "Georgian Badrijani Nigvzit",
+      "group": "caucasus-central-west-asia",
+      "slot": "evening",
+      "style": "discovery",
+      "mode": "link",
+      "post_id": "1243283225542345_122133882633455847",
+      "tracked_url": "https://fringetable.com/recipes/georgian-badrijani-nigvzit.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
