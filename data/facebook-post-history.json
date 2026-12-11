@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-10-31T01:59:39.069Z",
-      "slug": "trinidad-callaloo",
-      "name": "Trinidad Callaloo",
-      "group": "caribbean-lowcountry",
-      "slot": "evening",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122124696687455847",
-      "tracked_url": "https://fringetable.com/recipes/trinidad-callaloo.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-10-31T16:51:56.899Z",
       "slug": "haudenosaunee-three-sisters-soup",
       "name": "Haudenosaunee Three Sisters Soup",
@@ -1320,6 +1309,17 @@
       "mode": "link",
       "post_id": "1243283225542345_122133816777455847",
       "tracked_url": "https://fringetable.com/recipes/goan-bebinca.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-11T08:43:22.004Z",
+      "slug": "uzbek-samsa",
+      "name": "Uzbek Samsa",
+      "group": "caucasus-central-west-asia",
+      "slot": "afternoon",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122133849489455847",
+      "tracked_url": "https://fringetable.com/recipes/uzbek-samsa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
