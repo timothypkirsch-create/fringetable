@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-01T01:04:19.818Z",
-      "slug": "haitian-legim",
-      "name": "Haitian Legim",
-      "group": "caribbean-lowcountry",
-      "slot": "evening",
-      "style": "story",
-      "mode": "link",
-      "post_id": "1243283225542345_122124930957455847",
-      "tracked_url": "https://fringetable.com/recipes/haitian-legim.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-11-01T18:50:13.911Z",
       "slug": "georgian-chakhokhbili",
       "name": "Georgian Chakhokhbili",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134027455455847",
       "tracked_url": "https://fringetable.com/recipes/ethiopian-azifa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-12T09:55:29.235Z",
+      "slug": "bhutanese-jasha-maroo",
+      "name": "Bhutanese Jasha Maroo",
+      "group": "himalayas-south-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134070589455847",
+      "tracked_url": "https://fringetable.com/recipes/bhutanese-jasha-maroo.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
