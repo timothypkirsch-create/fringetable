@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-03T04:49:46.889Z",
-      "slug": "bhutanese-hoentay",
-      "name": "Bhutanese Hoentay",
-      "group": "himalayas-south-asia",
-      "slot": "evening",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122125398387455847",
-      "tracked_url": "https://fringetable.com/recipes/bhutanese-hoentay.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-11-03T19:44:47.601Z",
       "slug": "southern-thai-khao-yam",
       "name": "Southern Thai Khao Yam (Herbal Rice Salad)",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134400835455847",
       "tracked_url": "https://fringetable.com/recipes/ebci-blue-corn-tortillas.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-14T06:35:29.506Z",
+      "slug": "somali-sambuus-beef-sambusa",
+      "name": "Somali Sambuus (Beef Sambusa)",
+      "group": "horn-northeast-africa",
+      "slot": "afternoon",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134413075455847",
+      "tracked_url": "https://fringetable.com/recipes/somali-sambuus-beef-sambusa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
