@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-03T19:44:47.601Z",
-      "slug": "southern-thai-khao-yam",
-      "name": "Southern Thai Khao Yam (Herbal Rice Salad)",
-      "group": "southeast-asia",
-      "slot": "morning",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122125569387455847",
-      "tracked_url": "https://fringetable.com/recipes/southern-thai-khao-yam.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-11-03T22:13:41.243Z",
       "slug": "somali-bariis-iskukaris",
       "name": "Somali Bariis Iskukaris",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134413075455847",
       "tracked_url": "https://fringetable.com/recipes/somali-sambuus-beef-sambusa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-14T10:25:13.933Z",
+      "slug": "cherokee-kanuchi",
+      "name": "Cherokee Kanuchi",
+      "group": "indigenous-americas",
+      "slot": "evening",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134444287455847",
+      "tracked_url": "https://fringetable.com/recipes/cherokee-kanuchi.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
