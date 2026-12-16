@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-05T01:56:18.941Z",
-      "slug": "haitian-diri-kole-pwa-rouj",
-      "name": "Diri Kole ak Pwa Rouj",
-      "group": "caribbean-lowcountry",
-      "slot": "evening",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122125997853455847",
-      "tracked_url": "https://fringetable.com/recipes/haitian-diri-kole-pwa-rouj.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-11-05T19:44:27.012Z",
       "slug": "pueblo-blue-corn-atole",
       "name": "Pueblo Blue Corn Atole",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134781061455847",
       "tracked_url": "https://fringetable.com/recipes/sri-lankan-pol-sambol.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-16T08:54:48.333Z",
+      "slug": "azerbaijani-sheki-piti",
+      "name": "Sheki Piti",
+      "group": "caucasus-central-west-asia",
+      "slot": "afternoon",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134797159455847",
+      "tracked_url": "https://fringetable.com/recipes/azerbaijani-sheki-piti.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
