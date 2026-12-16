@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-05T19:44:27.012Z",
-      "slug": "pueblo-blue-corn-atole",
-      "name": "Pueblo Blue Corn Atole",
-      "group": "indigenous-americas",
-      "slot": "morning",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126176857455847",
-      "tracked_url": "https://fringetable.com/recipes/pueblo-blue-corn-atole.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-11-05T22:22:05.551Z",
       "slug": "georgian-cabbage-pkhali",
       "name": "Georgian Cabbage Pkhali",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134797159455847",
       "tracked_url": "https://fringetable.com/recipes/azerbaijani-sheki-piti.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-16T10:40:26.884Z",
+      "slug": "azerbaijani-meat-qutab",
+      "name": "Azerbaijani Meat Qutab",
+      "group": "caucasus-central-west-asia",
+      "slot": "evening",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134810419455847",
+      "tracked_url": "https://fringetable.com/recipes/azerbaijani-meat-qutab.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
