@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-05T22:22:05.551Z",
-      "slug": "georgian-cabbage-pkhali",
-      "name": "Georgian Cabbage Pkhali",
-      "group": "caucasus-central-west-asia",
-      "slot": "afternoon",
-      "style": "table",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126206221455847",
-      "tracked_url": "https://fringetable.com/recipes/georgian-cabbage-pkhali.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-11-06T02:50:37.031Z",
       "slug": "jamaican-escovitch-fish",
       "name": "Jamaican Escovitch Fish",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134810419455847",
       "tracked_url": "https://fringetable.com/recipes/azerbaijani-meat-qutab.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-16T21:34:24.555Z",
+      "slug": "lao-larb-neua",
+      "name": "Lao Larb Neua",
+      "group": "southeast-asia",
+      "slot": "morning",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134904961455847",
+      "tracked_url": "https://fringetable.com/recipes/lao-larb-neua.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
