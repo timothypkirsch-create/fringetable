@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-04T23:34:54.256Z",
-      "slug": "nigerian-jollof-rice",
-      "name": "Nigerian Jollof Rice",
-      "group": "maghreb-west-africa",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122125973985455847",
-      "tracked_url": "https://fringetable.com/recipes/nigerian-jollof-rice.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-11-05T01:56:18.941Z",
       "slug": "haitian-diri-kole-pwa-rouj",
       "name": "Diri Kole ak Pwa Rouj",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134693983455847",
       "tracked_url": "https://fringetable.com/recipes/egyptian-koshary.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-16T06:33:54.072Z",
+      "slug": "sri-lankan-pol-sambol",
+      "name": "Sri Lankan Pol Sambol",
+      "group": "himalayas-south-asia",
+      "slot": "morning",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134781061455847",
+      "tracked_url": "https://fringetable.com/recipes/sri-lankan-pol-sambol.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
