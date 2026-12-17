@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-06T22:35:14.603Z",
-      "slug": "ethiopian-azifa",
-      "name": "Ethiopian Azifa",
-      "group": "horn-northeast-africa",
-      "slot": "afternoon",
-      "style": "story",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126439261455847",
-      "tracked_url": "https://fringetable.com/recipes/ethiopian-azifa.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
-    },
-    {
       "published_at": "2026-11-07T03:21:32.289Z",
       "slug": "moroccan-harira",
       "name": "Moroccan Harira",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134938483455847",
       "tracked_url": "https://fringetable.com/recipes/algerian-chorba-frik.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
+    },
+    {
+      "published_at": "2026-12-17T17:54:49.493Z",
+      "slug": "malaysian-nasi-lemak",
+      "name": "Malaysian Nasi Lemak",
+      "group": "southeast-asia",
+      "slot": "morning",
+      "style": "discovery",
+      "mode": "photo",
+      "post_id": "1243283225542345_122135056203455847",
+      "tracked_url": "https://fringetable.com/recipes/malaysian-nasi-lemak.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
     }
   ]
 }
