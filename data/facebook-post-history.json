@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-07T03:21:32.289Z",
-      "slug": "moroccan-harira",
-      "name": "Moroccan Harira",
-      "group": "maghreb-west-africa",
-      "slot": "evening",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126478483455847",
-      "tracked_url": "https://fringetable.com/recipes/moroccan-harira.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
-    },
-    {
       "published_at": "2026-11-07T18:15:46.673Z",
       "slug": "assamese-khar-raw-papaya",
       "name": "Assamese Khar with Raw Papaya",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122135056203455847",
       "tracked_url": "https://fringetable.com/recipes/malaysian-nasi-lemak.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
+    },
+    {
+      "published_at": "2026-12-17T21:07:09.092Z",
+      "slug": "senegalese-thiakry",
+      "name": "Senegalese Thiakry",
+      "group": "maghreb-west-africa",
+      "slot": "afternoon",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122135075301455847",
+      "tracked_url": "https://fringetable.com/recipes/senegalese-thiakry.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
     }
   ]
 }
