@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-06T18:31:37.554Z",
-      "slug": "azerbaijani-sheki-piti",
-      "name": "Sheki Piti",
-      "group": "caucasus-central-west-asia",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126394417455847",
-      "tracked_url": "https://fringetable.com/recipes/azerbaijani-sheki-piti.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-11-06T22:35:14.603Z",
       "slug": "ethiopian-azifa",
       "name": "Ethiopian Azifa",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122134917597455847",
       "tracked_url": "https://fringetable.com/recipes/sri-lankan-egg-hoppers.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-17T03:15:38.677Z",
+      "slug": "algerian-chorba-frik",
+      "name": "Algerian Chorba Frik",
+      "group": "maghreb-west-africa",
+      "slot": "evening",
+      "style": "table",
+      "mode": "photo",
+      "post_id": "1243283225542345_122134938483455847",
+      "tracked_url": "https://fringetable.com/recipes/algerian-chorba-frik.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
