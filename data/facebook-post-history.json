@@ -2,17 +2,6 @@
   "version": 1,
   "posts": [
     {
-      "published_at": "2026-11-07T18:15:46.673Z",
-      "slug": "assamese-khar-raw-papaya",
-      "name": "Assamese Khar with Raw Papaya",
-      "group": "himalayas-south-asia",
-      "slot": "morning",
-      "style": "discovery",
-      "mode": "photo",
-      "post_id": "1243283225542345_122126664141455847",
-      "tracked_url": "https://fringetable.com/recipes/assamese-khar-raw-papaya.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=morning"
-    },
-    {
       "published_at": "2026-11-07T20:04:02.592Z",
       "slug": "seminole-rice-sofkee",
       "name": "Seminole Rice Sofkee",
@@ -1320,6 +1309,17 @@
       "mode": "photo",
       "post_id": "1243283225542345_122135075301455847",
       "tracked_url": "https://fringetable.com/recipes/senegalese-thiakry.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=afternoon"
+    },
+    {
+      "published_at": "2026-12-18T02:02:53.191Z",
+      "slug": "lowcountry-hoppin-john",
+      "name": "Lowcountry Hoppin' John",
+      "group": "caribbean-lowcountry",
+      "slot": "evening",
+      "style": "story",
+      "mode": "photo",
+      "post_id": "1243283225542345_122135101179455847",
+      "tracked_url": "https://fringetable.com/recipes/lowcountry-hoppin-john.html?utm_source=facebook&utm_medium=social&utm_campaign=fringetable_organic&utm_content=evening"
     }
   ]
 }
